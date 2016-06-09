@@ -10,4 +10,6 @@ Minimal example: http://jsfiddle.net/gx1yu3a0/3/
 
 Pagination and dot controls: http://jsfiddle.net/7hfb4p1a/3/
 
+Automatic bounce scroll: http://jsfiddle.net/fmg11deo/
+
 Feel free to add any good examples of features if you have them.
